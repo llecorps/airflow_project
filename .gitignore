@@ -1,0 +1,17 @@
+logs/
+plugins/
+__pycache__/
+*.pyc
+.env
+.env.local
+mlflow-data/
+
+# generated data
+raw_files/*
+!raw_files/.gitkeep
+clean_data/*
+!clean_data/.gitkeep
+
+# models
+*.pickle
+*.pckl
